@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyFetch - Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌤️ SkyFetch</h1>
+            <p class="tagline">Your Real-Time Weather Companion</p>
+        </header>
+
+        <!-- PART 2: Search Section -->
+        <div class="search-section">
+            <input 
+                type="text" 
+                id="cityInput" 
+                placeholder="Enter city name (e.g., London, Paris, Tokyo)"
+                autocomplete="off"
+            >
+            <button id="searchBtn">
+                🔍 Search
+            </button>
+        </div>
+
+        <main class="weather-card">
+            <div id="weatherDisplay" class="weather-info">
+                <h2 id="cityName">Search for a city</h2>
+                <div class="temp-container">
+                    <img id="weatherIcon" src="" alt="Weather icon" style="display: none;">
+                    <span id="temperature" class="temperature"></span>
+                </div>
+                <p id="description" class="description">Enter a city name above to get started!</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by OpenWeatherMap API</p>
+        </footer>
+    </div>
+
+    <!-- Axios Library for API calls -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <!-- Your JavaScript file -->
+    <script src="app.js"></script>
+</body>
+</html>
